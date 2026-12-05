@@ -23,9 +23,9 @@ Open-source tooling, evaluation suites, and architectural breakthroughs powering
 
 | Model | Specialty | Verified Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **`Web-Qwen4-35B-A3B`** | Single-File Frontend / 3D WebGL / Game / SVG | **`frontend_50 98.0%` · `web_hard_30 93.3% (+23.3)` · `</html>` 12× Jump · Macro 94.33%** | [BF16](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B) · [GGUF](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-GGUF) · [Live Space](https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery) |
+| **`Web-Qwen4-35B-A3B`** | Single-File Frontend / 3D WebGL / Game / SVG | **`frontend_50 98.0%` · `web_hard_30 93.3% (+23.3)` · `</html>` 12× Jump · Macro 94.33%** | [BF16](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF) · [Live Space](https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery) |
 | **`Qwen4-35B-A3B-RP-Uncensored`** | Anti-Slop Literary & RP Fine-Tune (+ SillyTavern JSON) | **Hard Refusal `0.0% (0/64)` · Edge `0/48` · ARC 94% / GSM8K 94% / HE 93.3% (`93.78% Macro`) · KL 0.0036** | [BF16](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF) |
-| **`Qwen4-35B-A3B-Abliterated`** | Hyper-Connection Dual-Subspace Generalist Base | **ARC 99% / GSM8K 96% / HE 95% (`96.67% Macro`) · KL 0.01186 · `191 t/s` Q4_K_M** | [BF16](https://huggingface.co/master-is-six/Qwen4-35B-A3B-Abliterated) · [GGUF](https://huggingface.co/master-is-six/Qwen4-35B-A3B-Abliterated-GGUF) |
+| **`Qwen4-35B-A3B-Abliterated`** | Hyper-Connection Dual-Subspace Generalist Base | **ARC 99% / GSM8K 96% / HE 95% (`96.67% Macro`) · KL 0.01186 · `191 t/s` Q4_K_M** | [BF16](https://huggingface.co/master-is-six/Qwen4-35B-A3B-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Qwen4-35B-A3B-Uncensored-GGUF) |
 
 ## Two Core Qwen4-35B-A3B Engineering Recipes
 
