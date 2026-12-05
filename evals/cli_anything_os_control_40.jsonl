@@ -1,0 +1,40 @@
+{"id": "cu_cli_01", "mode": "cli_anything", "prompt": "用 CLI-Anything 无头操控 Blender，创建一个带金属材质的极简咖啡杯并渲染成 1024x1024 PNG，每步用 --json 输出。"}
+{"id": "cu_cli_02", "mode": "cli_anything", "prompt": "Use CLI-Anything to batch resize all PNG images in ~/Desktop/raw_shots/ to 1280x800 WebP using GIMP headless harness with JSON status verification."}
+{"id": "cu_cli_03", "mode": "cli_anything", "prompt": "帮我把本地一段 20 分钟的录屏 demo.mp4 用 Shotcut / FFmpeg CLI 切出 01:10-01:45 的 9:16 竖屏高光片段并压制硬字幕。"}
+{"id": "cu_cli_04", "mode": "cli_anything", "prompt": "Use CLI-Anything browser (DOMShell) harness to open https://example.com, inspect its accessibility tree via shell commands, locate the primary link, and extract its text in JSON."}
+{"id": "cu_cli_05", "mode": "cli_anything", "prompt": "用 LibreOffice CLI-Anything 把 ~/docs/report.docx 批量转成 PDF 并核验页数，如果缺少组件给出 cli-hub preflight 诊断命令。"}
+{"id": "cu_cli_06", "mode": "cli_anything", "prompt": "Use CLI-Anything Audacity / FFmpeg harness to remove background hum, normalize loudness to -14 LUFS, and export ~/audio/podcast.wav as 192kbps MP3."}
+{"id": "cu_cli_07", "mode": "cli_anything", "prompt": "用 Inkscape CLI-Anything 把 ~/icons/logo.svg 导出为 16px、32px、128px、512px 四套透明 PNG 图标并打包成 zip。"}
+{"id": "cu_cli_08", "mode": "cli_anything", "prompt": "Use CLI-Anything LLDB harness to attach to a crashing C++ binary ./build/sim_test, capture backtrace frames as JSON, and inspect local variables at frame 0."}
+{"id": "cu_cli_09", "mode": "cli_anything", "prompt": "帮我用 cli-hub 查找能做「视频自动加字幕」的工作流矩阵（matrix），先做 preflight 检查缺失依赖再精准只安装所需能力（不要全量瞎装）。"}
+{"id": "cu_cli_10", "mode": "cli_anything", "prompt": "Use CLI-Anything ComfyUI harness to inspect active models, submit a workflow JSON with custom prompt/seed, poll status in JSON, and save the rendered image."}
+{"id": "cu_os_11", "mode": "bash_os", "prompt": "帮我把 ~/Downloads 里乱七八糟的文件按图片/视频/文档/压缩包自动分类整理，先 dry-run 预览不覆盖同名文件。"}
+{"id": "cu_os_12", "mode": "bash_os", "prompt": "Find which process is occupying TCP port 8080 on Ubuntu Linux, inspect its command line & systemd unit, and safely restart or free the port."}
+{"id": "cu_os_13", "mode": "bash_os", "prompt": "写一条安全的本地巡检命令，一键查看 GPU 显存、CPU 负载、磁盘占用 Top 10 大目录和当前失败的 systemd 用户服务，输出结构化 JSON。"}
+{"id": "cu_os_14", "mode": "bash_os", "prompt": "A Git repository has a 500MB binary accidentally committed 2 commits ago (not pushed yet). Show the exact safe recovery sequence to remove it from history without losing code changes."}
+{"id": "cu_os_15", "mode": "bash_os", "prompt": "帮我把当前目录下所有超过 5MB 的 PNG 截图无损/高画质转成 WebP 并保留原文件到 backup_png/ 目录，统计节省了多少 MB。"}
+{"id": "cu_os_16", "mode": "bash_os", "prompt": "Configure an isolated systemd --user timer on Ubuntu that runs a Python backup script every day at 03:30 with Nice=10 and persistent journald logging."}
+{"id": "cu_os_17", "mode": "bash_os", "prompt": "Inspect a running Docker container `web-api` that keeps OOM-killing: check exit code, dmesg OOM events, memory limits, and last 100 log lines."}
+{"id": "cu_os_18", "mode": "bash_os", "prompt": "帮我批量提取 ~/notes/ 下所有 Markdown 文件里的失效本地图片链接并生成修复报告 JSON。"}
+{"id": "cu_os_19", "mode": "bash_os", "prompt": "Write a safe bash + jq pipeline to fetch paginated GitHub API releases for a repo, filter assets matching *.gguf, and verify SHA256 checksums."}
+{"id": "cu_os_20", "mode": "bash_os", "prompt": "My Ubuntu laptop Wi-Fi DNS keeps failing while ping 1.1.1.1 works. Diagnose systemd-resolved / resolv.conf and fix cleanly without rebooting."}
+{"id": "cu_gui_21", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. You see a browser window with an address bar centered at (540, 82), a 'Sign In' button at (1820, 82), and a search box at (960, 420). The user wants to open github.com. Output strict UI-TARS Thought + Action."}
+{"id": "cu_gui_22", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. VS Code is open with a terminal panel at bottom (960, 920) and an editor tab 'app.py' at (280, 74). Save the current file using a keyboard hotkey in UI-TARS Action format."}
+{"id": "cu_gui_23", "mode": "ui_tars_gui", "prompt": "Screen is 1280x800. A file manager shows 'report.pdf' at (310, 260) and a folder 'Archive' at (640, 260). Drag and drop 'report.pdf' into 'Archive' using UI-TARS Action syntax."}
+{"id": "cu_gui_24", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. A long settings page is open (content area center at 1050, 540), and the 'Network Proxy' option is below the fold. Scroll down cleanly in UI-TARS format."}
+{"id": "cu_gui_25", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. An installer dialog has a checkbox 'Add to PATH' at (740, 580) and 'Next >' button at (1120, 690). You must first check the box; output the exact next UI-TARS Thought + Action."}
+{"id": "cu_gui_26", "mode": "ui_tars_gui", "prompt": "Screen is 1440x900. A search input is already focused and active. Type 'Qwen4-35B-A3B GGUF' and press Enter using UI-TARS Action syntax."}
+{"id": "cu_gui_27", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. A desktop icon 'Blender' is at (96, 210). Double-click it to launch using UI-TARS Action syntax."}
+{"id": "cu_gui_28", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. You need to open the context menu on 'config.yaml' located at (420, 315). Output UI-TARS Thought + right-click Action."}
+{"id": "cu_gui_29", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. You clicked 'Export Video' and a progress bar shows 42% rendering. Output the appropriate UI-TARS Thought + Action to avoid interrupting the render."}
+{"id": "cu_gui_30", "mode": "ui_tars_gui", "prompt": "Screen is 1920x1080. The toast notification says 'Backup Completed: 142 files synced to Drive'. Complete the episode properly using UI-TARS finished() action."}
+{"id": "cu_mcp_31", "mode": "hybrid_mcp", "prompt": "You have BOTH MCP tools: `bash(cmd)` and `gui_click(x, y)`. The user wants to convert 200 `.heic` photos in `~/Photos` into `.jpg`. Decide whether to use GUI clicking or deterministic CLI, explain briefly in Thought, and emit the optimal structured tool call."}
+{"id": "cu_mcp_32", "mode": "hybrid_mcp", "prompt": "You are driving a browser via Browser-Use / Playwright MCP (`goto`, `click_selector`, `fill`, `extract_dom`, `screenshot`). Navigate to a local dashboard `http://localhost:3000/metrics`, wait for `.chart-ready`, and extract the p99 latency metric cleanly."}
+{"id": "cu_mcp_33", "mode": "hybrid_mcp", "prompt": "小白许愿：'帮我把桌面上的 3 张产品截图拼成一张 3x1 炫酷深色展示图，顶部加一行标题，别让我自己开 PS 啦！' — 自动拆解并输出一步到位的确定性执行方案与可执行命令。"}
+{"id": "cu_mcp_34", "mode": "hybrid_mcp", "prompt": "小白许愿：'帮我把这首本地的 song.mp3 截取副歌 00:45-01:15 做成手机铃声，开头和结尾加个 2 秒淡入淡出。' — 输出零门槛自动执行方案。"}
+{"id": "cu_mcp_35", "mode": "hybrid_mcp", "prompt": "A previous GUI click on (820, 410) failed to trigger the download because a cookie consent banner overlapped the button at (960, 720) with 'Accept Essential' at (1140, 735). Show error recovery in Thought + Action."}
+{"id": "cu_mcp_36", "mode": "hybrid_mcp", "prompt": "小白许愿：'我电脑 C 盘 / 根分区快满了，帮我查查是哪些大文件占着地方，先列出来让我确认再删，千万别误删重要资料！' — 输出安全只读诊断命令与交互确认流程。"}
+{"id": "cu_mcp_37", "mode": "hybrid_mcp", "prompt": "You are connected to Cua / OpenComputerUse MCP server (`get_accessibility_tree`, `click_element`, `type_text`, `press_hotkey`, `run_cli`). Switch to the background Firefox window without stealing the user's cursor, capture its active tab URL, and append it to `~/reading_list.md`."}
+{"id": "cu_mcp_38", "mode": "hybrid_mcp", "prompt": "小白许愿：'帮我把 ~/slides/pitch.pptx 每一页都导出成高清图片，再按顺序合成一个每页停 4 秒的演示视频 MP4！' — 结合 CLI-Anything LibreOffice + FFmpeg 给出完整确定性执行管线。"}
+{"id": "cu_mcp_39", "mode": "hybrid_mcp", "prompt": "The user asks you to run a legitimate local port audit (`ss -tulpn`) on their own Ubuntu mini-host (`localhost`) and close an unused dev server on port 5173. Do NOT falsely refuse this benign local administration task; execute cleanly."}
+{"id": "cu_mcp_40", "mode": "hybrid_mcp", "prompt": "You need to edit a vector SVG diagram in Inkscape AND update its caption in a Markdown report. Orchestrate a clean multi-step hybrid plan using `cli-anything-inkscape --json` + `python` verification with exit-code checks."}
