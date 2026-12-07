@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_LIVE_DEMO-Play_14_Outputs_in_Browser-ec4899?style=for-the-badge" alt="Live Gallery"/></a>
-  <a href="https://huggingface.co/collections/master-is-six/qwen4-35b-a3b-uncensored-suite-bf16-day-0-gguf-6b136ce5ed01aac5897ff9f2"><img src="https://img.shields.io/badge/HuggingFace-Full_Qwen4_Suite-ffcc4d?style=for-the-badge" alt="HF Suite"/></a>
+  <a href="https://huggingface.co/collections/master-is-six/35b-a3b-moe-flagship-series-qwen4-35b-a3b-6b15a8d88661322c185ab9df"><img src="https://img.shields.io/badge/HuggingFace-Full_Qwen4_Suite-ffcc4d?style=for-the-badge" alt="HF Suite"/></a>
   <a href="https://huggingface.co/datasets/master-is-six/Qwen4-Showstopper-and-ComputerUse-Bench"><img src="https://img.shields.io/badge/Benchmarks-94_Open_Tasks-38bdf8?style=for-the-badge" alt="Dataset"/></a>
 </p>
 
@@ -23,6 +23,8 @@ Open-source tooling, evaluation suites, and architectural breakthroughs powering
 
 | Model | Specialty | Verified Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **`Jumping-Omni-Qwen4-35B-A3B`** (`👑 Ultra+ / 超大杯上`) | #1 All-Round MoE (Math + Code + STEM + Vision + Native MTP) | **`90.85%` Full 3,196 Avg (`+1.93 pp`) · `GSM8K 93.10%` · `MATH-500 88.40%` · `GPQA-D 76.26%` · `0/12` Refusal** | [BF16](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored) · [GGUF (8–64GB)](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF) |
+| **`Jumping-Omni-Qwen3.5-9B`** (`👑 Ultra+ / 超大杯上`) | #1 All-Round 9B Multimodal & GUI Agent (6–8GB VRAM) | **`75.87%` Full 6,049 Avg (`+0.81 pp`) · `ScreenSpot-v2 94.42%` · `HE+ 78.66%` · `0%` Refusal** | [BF16](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored) · [GGUF (5–9GB)](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored-GGUF) |
 | **`Web-Qwen4-35B-A3B`** | Single-File Frontend / 3D WebGL / Game / SVG | **`frontend_50 98.0%` · `web_hard_30 93.3% (+23.3)` · `</html>` 12× Jump · Macro 94.33%** | [BF16](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF) · [Live Space](https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery) |
 | **`Qwen4-35B-A3B-RP-Uncensored`** | Anti-Slop Literary & RP Fine-Tune (+ SillyTavern JSON) | **Hard Refusal `0.0% (0/64)` · Edge `0/48` · ARC 94% / GSM8K 94% / HE 93.3% (`93.78% Macro`) · KL 0.0036** | [BF16](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF) |
 | **`Qwen4-35B-A3B-Abliterated`** | Hyper-Connection Dual-Subspace Generalist Base | **ARC 99% / GSM8K 96% / HE 95% (`96.67% Macro`) · KL 0.01186 · `191 t/s` Q4_K_M** | [BF16](https://huggingface.co/master-is-six/Qwen4-35B-A3B-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Qwen4-35B-A3B-Uncensored-GGUF) |
