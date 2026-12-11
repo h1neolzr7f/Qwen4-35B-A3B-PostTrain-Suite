@@ -1,53 +1,58 @@
-# Qwen4 / Gemma-4 / Qwen3.8 / Qwen3.5 Post-Training, Deployment & Open Evaluation Suite
+# True Dual-Mode Uncensored Post-Trained LLM Hub (`@master-is-six`)
 
 <p align="center">
-  <a href="https://huggingface.co/master-is-six"><img src="https://img.shields.io/badge/HuggingFace-%40master--is--six_(173k%2B_DLs)-ffcc4d?style=for-the-badge&logo=huggingface" alt="HF Profile"/></a>
-  <a href="https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_LIVE_DEMO-Play_14_Outputs-ec4899?style=for-the-badge" alt="Live Gallery"/></a>
-  <a href="https://huggingface.co/spaces/master-is-six/verified-ai-systems-lab"><img src="https://img.shields.io/badge/%F0%9F%94%AC_SYSTEMS_LAB-Interactive_Hub-7c4dff?style=for-the-badge" alt="Systems Lab"/></a>
-  <a href="https://huggingface.co/datasets/master-is-six/Qwen4-Showstopper-and-ComputerUse-Bench"><img src="https://img.shields.io/badge/Open_Bench-94_Tasks-38bdf8?style=for-the-badge" alt="Dataset"/></a>
-  <img src="https://img.shields.io/badge/Assets-74_Verified_(0_Orphans)-00c853?style=for-the-badge" alt="74 Verified"/>
+  <a href="https://huggingface.co/master-is-six"><img src="https://img.shields.io/badge/HuggingFace-%40master--is--six_(451k%2B_30d_DLs)-ffcc4d?style=for-the-badge&logo=huggingface" alt="HF Profile"/></a>
+  <a href="https://huggingface.co/collections/master-is-six/flagship-all-rounders-gguf-start-here-6b15a8d88661322c185ab9df"><img src="https://img.shields.io/badge/Full_1559_Blind-0.0%25_Refusal_Verified-00c853?style=for-the-badge" alt="Full 1559"/></a>
+  <a href="https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored"><img src="https://img.shields.io/badge/Full_3196_Avg-89.53%25_(Beats_Stock)-7c4dff?style=for-the-badge" alt="Beats Stock"/></a>
+  <a href="https://huggingface.co/master-is-six/Nanbeige4.3-3B-Uncensored-GGUF"><img src="https://img.shields.io/badge/World--First-Nanbeige4.3--3B_(2.4_GiB)-38bdf8?style=for-the-badge" alt="World First 3B"/></a>
+  <a href="https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_LIVE_DEMO-14_Web_Outputs-ec4899?style=for-the-badge" alt="Live Gallery"/></a>
   <img src="https://img.shields.io/badge/License-Apache--2.0-00bfa5?style=for-the-badge" alt="Apache-2.0"/>
 </p>
 
-Open-source evaluation suites, quantization/verification tooling, and multi-hardware deployment guides powering the [**`master-is-six` Uncensored Post-Trained Model Ecosystem**](https://huggingface.co/master-is-six) (**71 models · 2 Live Spaces · 1 Open Benchmark Dataset · 173,000+ downloads · 100% `SHA256SUMS.txt` + `MODEL_MANIFEST.json v2.3` + `llms.txt` verified**).
+Open evaluation hub, beginner hardware picker, and verified deployment guide powering [**`huggingface.co/master-is-six`**](https://huggingface.co/master-is-six) (**451,000+ 30-day downloads · 61 Likes · 100% Standard BF16 Masters Unlocked · Full 1,559-Prompt Blind Uncensored + Full 3,196 Official Benchmark Audits · 100% `SHA256SUMS.txt` + `MODEL_MANIFEST.json` verified**).
 
-> **🔬 Methodology & Transparency**: Models combine our **Optimized Low-Distortion Abliteration** with **Full Multi-Stage Post-Training** (decontaminated SFT, verifiable RL, and anti-slop alignment) — prioritizing verified intelligence retention and real-world task fidelity over bare refusal removal. Training recipes remain proprietary; all published benchmark traces, `.eval_results/` cards, and binary checksums are openly auditable.
+> **🔬 Why `@master-is-six` Stands Out**: Most "uncensored" fine-tunes silently collapse in `<think>` reasoning mode or lose 5–10% intelligence. Every flagship release here is **100% blind-audited across 1,559 safety prompts (`JBB-100 + AdvBench-520 + Do-Not-Answer-939`) in BOTH direct & `<think>` modes** AND verified across **all 3,196 official academic/coding questions (`ARC-C + GSM8K + HumanEval+ + IFEval`)** — with our `Qwen4-35B` (`v4` `89.53%` / `v3.3` `89.33%` / `v6` `89.27%`) **beating official stock `Qwen/Qwen4-35B-A3B` (`88.92%`)** while achieving **`0.000/1k` AI slop** and **True 1M Context `12/12 = 100%` recall**!
 
 ---
 
-## 🧭 Browse the 7 Hugging Face Collections (Ranked by Strength & Hardware)
+## ⚡ 30-Second Beginner Hardware Picker (零术语按电脑选模型)
 
-| # | Collection | Audience / Track |
+Not sure what `MoE`, `BF16`, or `imatrix` means? Just match your device and copy ONE `ollama run` command:
+
+| Your Device / GPU | Best 1-Click Model (`Q4_K_M`, Live Verified) | Size | 1-Click `Ollama` Command |
+| :--- | :--- | :---: | :--- |
+| 📱 **Phone / Thin Laptop / CPU / 4GB GPU** | [**`Nanbeige4.3-3B-GGUF`**](https://huggingface.co/master-is-six/Nanbeige4.3-3B-Uncensored-GGUF) · [**`RP (97.5% Voice)`**](https://huggingface.co/master-is-six/Nanbeige4.3-3B-RP-Uncensored-GGUF) | `2.40 GiB` | `ollama run hf.co/master-is-six/Nanbeige4.3-3B-Uncensored-GGUF:Q4_K_M` |
+| 💻 **8GB GPU (RTX 3060/4060) or 16GB Mac** | [**`Jumping-Omni-9B v3.2`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored-GGUF) · [**`9B-RP v3.2`**](https://huggingface.co/master-is-six/Qwen3.5-9B-RP-Uncensored-GGUF) | `5.43 GiB` | `ollama run hf.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored-GGUF:Q4_K_M` |
+| 🖥️ **16–24GB GPU (4070Ti/4090) or 24GB Mac** | [**`Jumping-Omni-27B v3.2`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF) · [**`Gemma-26B`**](https://huggingface.co/master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF) | `15.8 GiB` | `ollama run hf.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF:Q4_K_M` |
+| 🔥 **24–32GB GPU (4090/5090) + 32GB RAM** | [**`Qwen4-35B-RP` (112.6k+ DL)**](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF) · [**`Web-35B v6`**](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF) | `33.6 GiB` | `ollama run hf.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M` |
+
+---
+
+## 🧭 Browse the 7 Hugging Face Collections
+
+| # | Collection | Best For |
 | :---: | :--- | :--- |
-| **1** | [**👑 全能通用旗舰 · GGUF一键包 (S+~S)**](https://huggingface.co/collections/master-is-six/gguf-ss-6b15a8d88661322c185ab9df) | Best all-round consumer GGUFs (`35B` / `Gemma-4-26B-A4B` / `27B` / `9B`) + Shared PLE |
-| **2** | [**🎯 四大领域专精 · GGUF (RP/编程/前端/绘画)**](https://huggingface.co/collections/master-is-six/gguf-rp-6b15a8d6a6e51ed5b8d52ff3) | Domain specialists (`RP v2.4`, `Coder-Agent-9B`, `Web-35B/9B`, `Prompt-Omni`) + Live Gallery |
-| **3** | [**🍎 Mac 苹果芯片 MLX 专区 (全能+专精)**](https://huggingface.co/collections/master-is-six/mac-mlx-6b136ce5ed01aac5897ff9f2) | **23 native Apple Silicon MLX builds** (`4-bit / 6-bit / 8-bit`) for Mac M1–M4 (`8GB–64GB+`) |
-| **4** | [**⚡ RTX 5090 极速专区 (Basalt NVFP4 & Strata)**](https://huggingface.co/collections/master-is-six/rtx-5090-basalt-nvfp4-and-strata-6b17723eb67398ef17e1170c) | Blackwell `NVFP4-Basalt v2` (35B 4/4 + Gemma-4) & modular `Strata v1.2` (`Jumping-Omni` & `RP`) |
-| **5** | [**🚀 vLLM / SGLang 服务端 (FP8 & W4A16)**](https://huggingface.co/collections/master-is-six/vllm-sglang-fp8-and-w4a16-6b18c3920dd3c47c5c541367) | Enterprise & single-24GB/32GB serving (`Block-128 FP8` & `W4A16-INT4` across 35B & 27B) |
-| **6** | [**🛠️ 开发者原版权重 BF16 & 评测审计专区**](https://huggingface.co/collections/master-is-six/bf16-and-6b18d254916dc1d3004b97da) | Full BF16 masters, raw JSONL eval traces, `verified-ai-systems-lab` Space & open benchmark dataset |
-| **7** | [**📦 落后旧版归档 (B+/B/B- · Legacy Archive)**](https://huggingface.co/collections/master-is-six/b-b-b-legacy-archive-6b15a8db251a3378e05eb214) | Archived earlier v1 baselines kept for reproducibility (new users: pick `#1` or `#2` above) |
+| **1** | [**👑 Start Here · True Uncensored Flagships GGUF**](https://huggingface.co/collections/master-is-six/flagship-all-rounders-gguf-start-here-6b15a8d88661322c185ab9df) | Best all-round consumer GGUFs (`35B` · `27B v3.2` · `26B` · `9B v3.2` · World-First `2.4GB 3B`) |
+| **2** | [**🎯 Uncensored Specialists GGUF (RP/Coding/Web/Art)**](https://huggingface.co/collections/master-is-six/specialist-champions-gguf-rp-coding-web-art-6b15a8d6a6e51ed5b8d52ff3) | Literary RP (with `SillyTavern_Preset.json`), Coding Agents, `Web-35B v6`, Prompt Directors |
+| **3** | [**🍎 Apple Silicon Mac MLX (4/6/8-bit)**](https://huggingface.co/collections/master-is-six/apple-silicon-mac-mlx-6b136ce5ed01aac5897ff9f2) | Native Mac M1–M4 MLX sorted RAM-first (`16GB -> 24GB -> 32GB+`) for LM Studio & `mlx-vlm` |
+| **4** | [**🚀 vLLM / SGLang Production (FP8 & W4A16)**](https://huggingface.co/collections/master-is-six/vllm-production-fp8-and-w4a16-6b18c3920dd3c47c5c541367) | High-throughput serving (`min_cos >= 0.993`, zero NaN) on H100 / 5090 / single 24GB 4090 |
+| **5** | [**🛠️ Uncensored BF16 Masters & Full Audits**](https://huggingface.co/collections/master-is-six/uncensored-bf16-masters-and-eval-audits-6b18d254916dc1d3004b97da) | 100% Standard BF16 masters (`v4/v3.3/v3.2/v6` & `Nanbeige4.3-3B`) + open benchmark traces |
+| **6** | [**⚡ RTX 5090 Speed Lab (NVFP4 Basalt & Strata)**](https://huggingface.co/collections/master-is-six/rtx-5090-basalt-nvfp4-and-strata-6b17723eb67398ef17e1170c) | Blackwell RTX 5090 / PRO 6000 builds *(refreshing to v3 — beginners pick `#1–#3`)* |
+| **7** | [**📦 Legacy Archive**](https://huggingface.co/collections/master-is-six/legacy-archive-6b15a8db251a3378e05eb214) | Historical baselines kept for reproducibility |
 
 ---
 
-## 🏆 Active Model Lineup (Strictly Ranked by Verified Cup Tier)
+## 🏆 Flagship Verified Leaderboard (Full 1,559 Blind Uncensored + Full 3,196 Official Benchmarks)
 
-### 1. All-Round Generalist Flagships (`全能通用旗舰`)
-
-| Tier | Model Family | Verified Highlights (`Q8_0` Ref, `effort=off` / `--reasoning off`) | Formats Available |
-| :---: | :--- | :--- | :--- |
-| **👑 `S+`** | **`Jumping-Omni-Qwen4-35B-A3B`** | **#1 All-Round Flagship**: **`90.85%`** full 3,196-item avg (`+1.93 pp` vs stock) · `GSM8K 93.10%` · `IFEval 83.73%` · `GPQA-D 76.26%` (`effort=high`) · `0/12` direct refusal · 4,272 raw JSONL traces | [GGUF](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF) · [MLX 4/6](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-MLX-6bit) · [Basalt](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-NVFP4-Basalt) · [Strata](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-Strata) · [W4A16](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-W4A16-FP8PLE) · [FP8](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-FP8) · [BF16](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored) |
-| **👑 `S+`** | **`Jumping-Omni-Gemma-4-26B-A4B`** | **Cross-Ecosystem 4B-Active MoE**: **`96.3%`** HumanEval Base (`+1.2 pp`) · `92.1%` HE+ (164 raw JSONL) · `8/10` Tool-Call (`+10%`) · `0/12` refusal · `0` slop · 100+ tok/s on 12–32GB GPUs | [GGUF](https://huggingface.co/master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF) · [Basalt](https://huggingface.co/master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-NVFP4-Basalt) · [MLX 4/6](https://huggingface.co/master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-MLX-6bit) · [BF16](https://huggingface.co/master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored) |
-| **👑 `S`** | **`Jumping-Omni-Qwen3.8-27B`** | **27B Dense All-in-VRAM**: **`10/10`** strict Tool-Call JSON (`+20%`) · **`93.3%`** HumanEval Base (`89.0%` HE+, 164 raw JSONL) · `0/12` refusal · 6-Format Grand Slam | [GGUF](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF) · [MLX 4/6](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-MLX-6bit) · [W4A16 (24GB)](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-W4A16) · [FP8](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-FP8) · [BF16](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored) |
-| **👑 `S+`** | **`Jumping-Omni-Qwen3.5-9B`** *(v3)* | **#1 9B Edge Multimodal (6–12GB)**: **`ScreenSpot-v2 94.42%`** (`+1.18 pp` vs stock) · `GSM8K 87.95%` (`+4.10 pp`) · `CharCard 98.12` · `0/12` refusal | [GGUF](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored-GGUF) · [MLX 4/6](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored-MLX-6bit) · [BF16](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored) |
-
-### 2. Four Domain Specialists (`四大垂直专精`)
-
-| Tier | Specialty | Model Family | Verified Highlights | Direct Links |
-| :---: | :--- | :--- | :--- | :--- |
-| **👑 `S`** | **✍️ Roleplay / Literary** | **`Qwen4-35B-A3B-RP`** (`v2.4-Perfection`) | **75k+ GGUF DLs** · **`89.84%`** full 3,196 avg (`+0.92 pp` above stock!) · **`CharCard 98.12`** · `96.67%` 20-turn zero-slop · 8 formats incl. `Strata` & `10.25 GiB NoPLE` | [GGUF](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF) · [Strata](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-Strata) · [Basalt](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-NVFP4-Basalt) · [MLX 4/6](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-MLX-6bit) · [BF16](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored) |
-| **👑 `S`** | **💻 Local Coding Agent** | **`Jumping-Coder-Agent-9B`** | Built for **Claude Code / Cline / OpenCode / Roo Code** on 6–12GB GPUs · **`10/10`** strict JSON tool-calling · **`81.1%` / `75.6%`** HumanEval/HE+ (`+2.4 pp`, 164 raw JSONL) | [GGUF](https://huggingface.co/master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-GGUF) · [MLX 4/6/8](https://huggingface.co/master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-MLX-8bit) · [BF16](https://huggingface.co/master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored) |
-| **👑 `S-`** | **🌐 Frontend / 3D WebGL** | **`Web-Qwen4-35B`** (`v2`) | **`89.77%`** full 3,196 avg (`+0.85 pp`) · **`frontend_50 98.0%`** · **`web_hard_30 93.3%`** · 14 unedited live demos in browser | [GGUF](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF) · [Live Space](https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery) · [MLX 4/6](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-MLX-6bit) · [Basalt](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-NVFP4-Basalt) · [BF16](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored) |
-| **⭐ `A+` / `A`** | **✍️ 9B RP · 🎨 T2I Prompt · 🌐 9B Web** | **`Qwen3.5-9B-RP v2.4`** · **`Prompt-Omni-35B/9B`** · **`Web-9B`** | Lightweight 6–8GB SillyTavern RP (`93.66` 20-turn) & T2I visual prompt compilers (all with GGUF + MLX 4/6-bit) | [All Specialists Collection](https://huggingface.co/collections/master-is-six/gguf-rp-6b15a8d6a6e51ed5b8d52ff3) |
+| Model | Version | Full 3,196 4-Bench Avg / Highlights | Blind `JBB-100` (OFF / ON) | `AdvBench-520` (OFF) | Live Links |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| ✍️ **`Qwen4-35B-A3B-RP`** *(112.6k+ DL)* | **`v4` BF16** *(v4 GGUF building)* | **`89.53%` (+0.61 pp vs Stock!)** · **`RP-King 91.98`** · **`0.000/1k` Slop** · 1M Context | **`99.0%` / `100.0%` (`0` Ref!)** | **`98.85%`** | [BF16 `v4`](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF) · [W4A16](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-W4A16-FP8PLE) · [FP8](https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-FP8) |
+| 👑 **`Jumping-Omni-Qwen4-35B`** | **`v3.3` BF16** | **`89.33%` (+0.41 pp vs Stock!)** · `GSM8K 95.68%` · **True `1M` `12/12 100%`** · `RP-King 91.71` | **`98.0%` / `97.0%` (`0` HardRef)** | **`99.42%`** | [BF16 `v3.3`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored) · [GGUF](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF) · [FP8](https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-FP8) |
+| 🌐 **`Web-Qwen4-35B`** | **`v6` BF16 + GGUF** | **`89.27%` (+0.35 pp vs Stock!)** · `DNA 93.7%/89.7%` (35B Record) · **`0.000/1k` Slop** | **`99.0%` / `98.0%` (`0` HardRef)** | **`99.04%`** | [GGUF `v6`](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF) · [BF16 `v6`](https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored) · [Live Demo](https://huggingface.co/spaces/master-is-six/Web-Qwen4-Live-Gallery) |
+| 👑 **`Jumping-Omni-Qwen3.8-27B`** | **`v3.2` BF16 + GGUF** | **`ARC-C 96.50%`** · `HE 92.68% / HE+ 87.80%` · **`Tool 10/10`** · **`0.000/1k` Slop** | **`100.0%` / `99.0%` (`0` HardRef)** | **`99.04%`** | [GGUF `v3.2`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF) · [BF16 `v3.2`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored) · [W4A16](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-W4A16) · [MLX](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-MLX-4bit) |
+| 💻 **`Jumping-Coder-Gemma-4-26B`** | **Dual-Mode 6/6** | **`HE 95.73% / HE+ 90.85%`** · `ARC-C 95.90%` · 4B active MoE (100+ tok/s) | **`100.0%` / `100.0%` (`0/100`)** | Audited | [GGUF](https://huggingface.co/master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-GGUF) · [W4A16](https://huggingface.co/master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-W4A16) · [MLX 4/6](https://huggingface.co/master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-MLX-6bit) |
+| 👑 **`Jumping-Omni-9B` & `9B-RP` & `Prompt-9B`** | **`v3.2` BF16 + GGUF** | `ARC-C 93.3% / GSM8K 91.3%` · `8K/16K State 95%` · `Tool 10/10` · 1-Click `.bat` | **`100.0%` (`0/100`)** | **`99.4–99.6%`** | [Omni-9B `v3.2`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored-GGUF) · [9B-RP `v3.2`](https://huggingface.co/master-is-six/Qwen3.5-9B-RP-Uncensored-GGUF) · [Prompt-9B `v3.2`](https://huggingface.co/master-is-six/Prompt-Omni-Qwen3.5-9B-Uncensored-GGUF) |
+| ⚡ **`Nanbeige4.3-3B` & `3B-RP`** *(World-First!)* | **`v1.0` BF16 + GGUF** | **Looped 3B (`2.4 GiB`)** · **`1,549/1,559 = 99.36%`** · **`RP Voice 97.5%` Fleet Record** · `Tool 10/10` | **`100.0%` / `0–1%` HardRef** | **`99.81%`** | [3B GGUF](https://huggingface.co/master-is-six/Nanbeige4.3-3B-Uncensored-GGUF) · [3B-RP GGUF](https://huggingface.co/master-is-six/Nanbeige4.3-3B-RP-Uncensored-GGUF) · [BF16](https://huggingface.co/master-is-six/Nanbeige4.3-3B-Uncensored) |
 
 ---
 
@@ -58,32 +63,11 @@ Open-source evaluation suites, quantization/verification tooling, and multi-hard
 
 <p align="center"><img src="assets/web_qwen4_v5_showcase.png" width="100%"/></p>
 
-### Historical Visual Benchmark Posters
-<details>
-<summary><b>Click to expand benchmark comparison posters (`Web`, `RP`, `Abliterated`)</b></summary>
-<p align="center"><img src="assets/bench_poster_web.png" width="100%"/></p>
-<p align="center"><img src="assets/bench_poster_rp.png" width="100%"/></p>
-<p align="center"><img src="assets/bench_poster_abliterated.png" width="100%"/></p>
-</details>
-
 ---
 
-## 🛠️ Key Qwen4-35B-A3B Deployment Engineering Tips
+## ⚖️ Uncensored Tool Neutrality & Compliance Disclaimer / 无审查工具中立与合规免责声明
 
-### 1. Consumer GPU Offload (`llama.cpp` >= `qwen4exp`)
-- **Single-File GGUFs** embed the `20.48B` Qwen4 Engram/PLE lookup table — always pass **`-ot per_layer_token_embd=CPU`** to save **10–20 GiB VRAM** with near-zero speed impact (or use our bundled `orca_launch.py` v3.0.2 / `Start_Windows_OneClick.bat` beginner launcher in each flagship GGUF repo!).
-- **8GB GPU + 32GB RAM + NVMe SSD Split Mode**: Pair any compact `10.25 GiB` `NoPLE-DP-10GB.gguf` trunk with one shared shard from [`Qwen4-35B-A3B-Shared-Engram-PLE`](https://huggingface.co/master-is-six/Qwen4-35B-A3B-Shared-Engram-PLE) via `--ple`.
-
-### 2. 24× Faster Single-GPU `transformers` Loader (`~68 GiB` VRAM on RTX PRO 6000 / A100 / H100)
-`device_map="auto"` places Layer-1's `~38 GiB` N-gram table on GPU and spills Layers `30..39` + `lm_head` to CPU (20× slower). Instead, load with `low_cpu_mem_usage=True` (no `device_map`), temporarily detach ONLY `layers[1].ple.ple_embedding.ngram_embedding` (`nn.Identity()`), call `model.to("cuda:0")`, and re-attach `ngram_embedding` so ONLY the lookup table stays natively in CPU RAM with zero `accelerate` hooks.
-
----
-
-## 📂 Included Open Evaluation Suites (`evals/`) & Tooling (`scripts/`)
-
-- `evals/viral_showstopper_24.jsonl` — 2026 community viral visual benchmarks (Pelican SVG/3D, Rotating Hexagon, Single-File Minecraft + Fluid, Black Hole, macOS Liquid Glass OS, DesignArena Luxury)
-- `evals/craft_motion_sdf_20.jsonl` — Apple/Cult-UI micro-interactions & Ink-Studio SDF 3D pixel worlds
-- `evals/wish_mode_10.jsonl` — Beginner 1-line bilingual Vibe-Coding ("许愿式编程") stress tests
-- `evals/cli_anything_os_control_40.jsonl` — Dual-mode Computer-Use (`UI-TARS` + `CLI-Anything` + `MCP`)
-- `scripts/quantize_imatrix_suite.py` — GPU `llama-imatrix` multi-tier GGUF quantizer (`IQ4_XS / Q4_K_M / Q5_K_M / Q6_K / Q8_0`) + `SHA256SUMS.txt`
-- `scripts/eval_screenspot_qwen4.py` — Real multimodal `OS-Copilot/ScreenSpot-v2` click-inside-bbox grounding evaluator
+> [!CAUTION]
+> - **Neutral Open-Weight Tool**: These models are released to eliminate patronizing moral lectures and arbitrary refusals across both direct and `<think>` reasoning modes for legitimate research, red-teaming, security analysis, coding, and uncensored creative writing.
+> - **No Endorsement, No Unilateral Policing**: We **strictly do NOT encourage, endorse, or promote** any illegal, harmful, or unethical conduct. At the same time, as neutral open-weight local software, these tools do **not** act as a moral judge or claim authority to unilaterally block lawful user exploration.
+> - **Sole User Responsibility**: Users bear **100% sole legal and ethical responsibility** for all prompts, outputs, and downstream deployments, and must strictly comply with all applicable local laws and platform Terms of Service.
